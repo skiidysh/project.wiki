@@ -7,6 +7,6 @@
 - [Оценка идей](./Оценка-идей)
 
 ## Участники:
-- [Тетенев Александр] - автор репозитория
-- [Миронченко Светлана](./https://github.com/minixips)
-- [Антонов Максим](./https://github.com/Karnagelized)
+- [Тетенев Александр](https://github.com/skiidysh) - автор репозитория
+- [Миронченко Светлана](https://github.com/minixips)
+- [Антонов Максим](https://github.com/Karnagelized)
